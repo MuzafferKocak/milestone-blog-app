@@ -31,7 +31,7 @@ const CommentForm = ({ comments, id, sendComment, formatDate, user }) => {
             }}
           >
             <Avatar sx={{ width: 32, height: 32 }} />
-            <Box>
+            <Box sx={{ minWidth: 0, overflowWrap: "anywhere" }}>
               <Box sx={{ display: "flex", alignItems: "baseline", gap: 1, flexWrap: "wrap" }}>
                 <Typography variant="subtitle2">{comment?.userId?.username}</Typography>
                 <Typography variant="caption" color="text.secondary">

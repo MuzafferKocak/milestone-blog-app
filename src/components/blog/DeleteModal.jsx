@@ -36,7 +36,7 @@ const DeleteModal = ({ openDelete, handleCloseDelete, id }) => {
           This action cannot be undone.
         </Typography>
       </DialogContent>
-      <DialogActions sx={{ px: 3, pb: 2, gap: 1 }}>
+      <DialogActions sx={{ px: 3, pb: 2 }}>
         <Button variant="outlined" onClick={handleCloseDelete}>
           Cancel
         </Button>

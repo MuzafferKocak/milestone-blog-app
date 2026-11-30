@@ -73,6 +73,12 @@ export const getTheme = (mode) => {
           },
         },
       },
+      MuiMenu: {
+        //* Rand, damit sich Menüs im Dunkel-Modus vom Hintergrund abheben
+        styleOverrides: {
+          paper: { border: `1px solid ${c.border}` },
+        },
+      },
       MuiChip: {
         styleOverrides: {
           root: { borderRadius: 999, fontWeight: 500 },

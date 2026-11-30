@@ -53,14 +53,14 @@ const NavBar = ({ setPrefersDarkMode, prefersDarkMode }) => {
     <AppBar position="sticky">
       <Container maxWidth="lg">
         <Toolbar disableGutters sx={{ gap: 1, minHeight: { xs: 64 } }}>
-          {/* Logo */}
-          <Box
-            component="img"
-            src={Logo}
-            alt="logo"
+          {/* Logo: echter Knopf, damit er per Tab-Taste erreichbar ist */}
+          <IconButton
             onClick={() => navigate("/")}
-            sx={{ width: 36, height: 36, mr: 2, cursor: "pointer" }}
-          />
+            aria-label="Go to home page"
+            sx={{ p: 0, mr: 2, borderRadius: 1 }}
+          >
+            <Box component="img" src={Logo} alt="" sx={{ width: 36, height: 36 }} />
+          </IconButton>
 
           {/* Handy: Menü-Symbol */}
           <Box sx={{ flexGrow: 1, display: { xs: "flex", md: "none" } }}>

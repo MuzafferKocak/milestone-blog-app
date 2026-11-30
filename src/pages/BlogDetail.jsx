@@ -121,7 +121,11 @@ const BlogDetail = () => {
 
       {/* Kategorie, Titel, Autor */}
       <CategoryChip name={blogsDetail?.categoryId?.name} />
-      <Typography variant="h3" component="h1" sx={{ mt: 1.5, mb: 2, fontSize: { xs: "2rem", md: "2.6rem" } }}>
+      <Typography
+        variant="h3"
+        component="h1"
+        sx={{ mt: 1.5, mb: 2, fontSize: { xs: "2rem", md: "2.6rem" }, overflowWrap: "anywhere" }}
+      >
         {blogsDetail?.title}
       </Typography>
 
@@ -182,6 +186,7 @@ const BlogDetail = () => {
         sx={{
           lineHeight: 1.7,
           fontSize: "1.05rem",
+          overflowWrap: "anywhere", //* lange Wörter/Links umbrechen statt seitlich scrollen
           "& img": { maxWidth: "100%", height: "auto", borderRadius: 2 },
           "& a": { color: "primary.main" },
         }}
@@ -205,6 +210,7 @@ const BlogDetail = () => {
         <IconButton
           onClick={handleLikeButton}
           aria-label="like"
+          aria-pressed={userLike}
           sx={{ color: userLike ? "error.main" : "text.secondary" }}
         >
           {userLike ? <FavoriteIcon /> : <FavoriteBorderIcon />}
