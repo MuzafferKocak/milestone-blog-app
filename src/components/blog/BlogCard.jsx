@@ -61,11 +61,16 @@ const BlogCard = ({
     navigate(`/blogdetail/${id}`);
   };
 
-  const date = new Date(createdAt).toLocaleDateString("en-GB", {
-    day: "numeric",
-    month: "short",
-    year: "numeric",
-  });
+  //* Ohne gültiges Datum nichts anzeigen (statt "Invalid Date")
+  const parsedDate = new Date(createdAt);
+  const date = isNaN(parsedDate.getTime())
+    ? ""
+    : parsedDate.toLocaleDateString("en-GB", {
+        day: "numeric",
+        month: "short",
+        year: "numeric",
+      });
+  const meta = [author, date].filter(Boolean).join(" · ");
 
   //* HTML-Tags aus dem Inhalt entfernen, damit der Auszug sauber ist
   const excerpt = (content || "").replace(/<[^>]*>/g, " ");
@@ -87,7 +92,7 @@ const BlogCard = ({
         <Box sx={{ display: "flex", alignItems: "center", gap: 1, flexWrap: "wrap" }}>
           <CategoryChip name={category} />
           <Typography variant="caption" color="text.secondary">
-            {author ? `${author} · ${date}` : date}
+            {meta}
           </Typography>
         </Box>
 
