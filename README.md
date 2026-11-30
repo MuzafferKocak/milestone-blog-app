@@ -1,3 +1,5 @@
+> **Umgezogen:** Dieses Projekt wird jetzt im Monorepo **[blog-app](https://github.com/MuzafferKocak/blog-app)** weitergeführt (Ordner [`frontend/`](https://github.com/MuzafferKocak/blog-app/tree/main/frontend)). Dieses Repository ist archiviert.
+
 ## Blog App Frontend
 
 Die Blog App ist eine moderne Webanwendung, mit der Nutzer Blogs erstellen, bearbeiten, liken und kommentieren können. Die App ist responsiv gestaltet und bietet eine einfache sowie intuitive Benutzererfahrung.
