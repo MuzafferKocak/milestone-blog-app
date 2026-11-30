@@ -109,6 +109,7 @@ const BlogCard = ({
         <IconButton
           size="small"
           aria-label="like"
+          aria-pressed={Boolean(isLiked)}
           onClick={handleLikeButton}
           sx={{ color: isLiked ? "error.main" : "text.secondary" }}
         >

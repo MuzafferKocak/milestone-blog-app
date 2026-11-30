@@ -210,6 +210,7 @@ const BlogDetail = () => {
         <IconButton
           onClick={handleLikeButton}
           aria-label="like"
+          aria-pressed={userLike}
           sx={{ color: userLike ? "error.main" : "text.secondary" }}
         >
           {userLike ? <FavoriteIcon /> : <FavoriteBorderIcon />}
